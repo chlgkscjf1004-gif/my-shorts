@@ -27,3 +27,4 @@ Node.js, Playwright, Python, numpy, ffmpeg가 필요합니다.
 - hypit을 새 작업 공간에서 처음 쓸 때: `npm install -g --ignore-scripts @hypit/hypit@0.3.8`
 - hypit의 AI 영상 생성은 외부 유료 서비스입니다. 로그인, 결제, 유료 생성은 반드시 먼저 허락을 받습니다.
 - `몽실이와리나`: 짧은 만화 1~3화와 원본
+- `판례영상`: 판례 쇼츠 2편, 채널 아이콘, 다음 편 후보와 원본
