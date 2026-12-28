@@ -28,3 +28,7 @@ Node.js, Playwright, Python, numpy, ffmpeg가 필요합니다.
 - hypit의 AI 영상 생성은 외부 유료 서비스입니다. 로그인, 결제, 유료 생성은 반드시 먼저 허락을 받습니다.
 - `몽실이와리나`: 짧은 만화 1~4화와 원본
 - `판례영상`: 판례 쇼츠 2편, 채널 아이콘, 다음 편 후보와 원본
+- `.claude/skills/humanizer`: AI가 쓴 티가 나는 글을 자연스럽게 고치는 스킬입니다. 영어 글 기준입니다.
+  [blader/humanizer](https://github.com/blader/humanizer) 5.0.2 (커밋 `772ddef`, MIT 라이선스)
+- `.claude/skills/grill-me`, `.claude/skills/grilling`: 질문을 주고받으며 계획의 빈틈을 찾는 스킬입니다. grill-me는 grilling이 있어야 움직이니 둘을 같이 둡니다.
+  [mattpocock/skills](https://github.com/mattpocock/skills) (커밋 `a4351dd`, MIT 라이선스)
