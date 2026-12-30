@@ -32,3 +32,7 @@ Node.js, Playwright, Python, numpy, ffmpeg가 필요합니다.
   [blader/humanizer](https://github.com/blader/humanizer) 5.0.2 (커밋 `772ddef`, MIT 라이선스)
 - `.claude/skills/grill-me`, `.claude/skills/grilling`: 질문을 주고받으며 계획의 빈틈을 찾는 스킬입니다. grill-me는 grilling이 있어야 움직이니 둘을 같이 둡니다.
   [mattpocock/skills](https://github.com/mattpocock/skills) (커밋 `a4351dd`, MIT 라이선스)
+- `.claude/skills/yt-*` (11개): 유튜브 대본, 제목, 시청 이탈, 채널 진단, 업로드 계획 등을 돕는 스킬입니다. 서로 파일을 나눠 쓰니 같이 둡니다. 첫마디와 제목 점수는 영어 기준이라 한국어에는 쓰지 않습니다.
+  [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) (커밋 `a2feb21`, MIT 라이선스)
+- `.claude/skills/ffmpeg-skill`: 영상 자르기, 자막, 소리 크기를 맞추는 스킬입니다. 새 대화에서는 `npm install -g --ignore-scripts ffmpeg-skill@5.6.2`를 먼저 실행합니다.
+  [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) (5.6.2, MIT 라이선스)
